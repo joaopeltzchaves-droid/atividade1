@@ -1,0 +1,144 @@
+/* Configurações Gerais da Página */
+body {
+    background-color: #000000; /* Fundo Preto */
+    color: #ffffff;             /* Texto padrão Branco */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+h1, p {
+    text-align: center;
+}
+
+hr {
+    border: 1px solid #222;
+    margin-bottom: 30px;
+}
+
+/* Estilização das Listas */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 15px;
+}
+
+/* --- Cores Personalizadas por Clube --- */
+
+/* Santos (Primeira Passagem) - Branco e Prata */
+#Santos, [id="Santos"] ~ ul {
+    color: #e0e0e0;
+}
+
+/* Barcelona - Azul e Grená (Efeito de degradê no texto) */
+#Barcelona, [id="Barcelona"] ~ ul {
+    background: linear-gradient(to right, #004d98, #a50044);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: block;
+}
+
+/* Paris-Saint-Germain - Vermelho Vinho */
+#Paris-Saint-Germain, [id="Paris-Saint-Germain"] ~ ul {
+    color: #800020; /* Tom Vinho / Bordeaux */
+}
+
+/* Al-Hilal - Azul Claro */
+#Al-Hilal, [id="Al-Hilal"] ~ ul {
+    color: #87CEEB; /* Azul Céu / Claro */
+}
+
+/* Santos (Segunda Passagem) - Branco Puro */
+[id="Santos segunda passagem"], [id="Santos segunda passagem"] ~ ul {
+    color: #ffffff; 
+}
+
+/* Seleção Brasileira - Verde e Amarelo (Efeito de degradê no texto) */
+#Sele\e7\e3o, [id="Seleção"] ~ ul {
+    background: linear-gradient(to right, #009c3b, #ffdf00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: block;
+}
+
+/* Títulos das seções */
+h3, h4 {
+    margin-top: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ffffff; /* Mantém os títulos em branco para melhor leitura */
+}
+
+/* Estilização do Botão de Curtidas */
+#btn-curtir {
+    font-size: 2.5rem;
+    background: linear-gradient(45deg, #009c3b, #ffdf00); /* Fundo Verde e Amarelo da Seleção */
+    border: none;
+    border-radius: 50%; /* Deixa o botão redondo */
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 156, 59, 0.4);
+    transition: transform 0.1s, box-shadow 0.2s;
+    
+    /* Garante que o emoji não herde o sumiço do texto */
+    -webkit-background-clip: initial;
+    -webkit-text-fill-color: initial;
+}
+
+#btn-curtir:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 223, 0, 0.6);
+}
+
+/* Container das curtidas - Alinha o botão e o texto em coluna */
+.secao-curtidas {
+    display: flex;
+    flex-direction: column; /* Força o texto a ir para baixo do botão */
+    align-items: center;    /* Centraliza os dois na tela */
+    justify-content: center;
+    gap: 15px;              /* Cria um espaço seguro entre o botão e o número */
+    margin: 40px 0;
+}
+
+/* Estilização do Botão de Curtidas */
+#btn-curtir {
+    font-size: 2.5rem;
+    background: linear-gradient(45deg, #009c3b, #ffdf00); /* Fundo Verde e Amarelo */
+    border: none;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 156, 59, 0.4);
+    transition: transform 0.1s;
+    
+    /* Proteção para o emoji não sumir */
+    -webkit-background-clip: initial;
+    -webkit-text-fill-color: initial;
+}
+
+#btn-curtir:hover {
+    transform: scale(1.05);
+}
+
+/* Estilização do Texto do Contador */
+#contador-curtidas {
+    color: #ffffff !important;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0; /* Remove margens extras que causam sobreposição */
+    
+    /* Proteção para o texto não sumir com o degradê dos outros blocos */
+    -webkit-background-clip: initial;
+    -webkit-text-fill-color: #ffffff;
+}
